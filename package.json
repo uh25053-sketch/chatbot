@@ -1,0 +1,12 @@
+{
+  "name": "sahara-tpsodl",
+  "version": "1.0.0",
+  "description": "Sahara - TPSODL 24x7 Employee Wellness Chatbot powered by Grok AI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
